@@ -1,0 +1,4 @@
+Variant,Description,Top-10 Relevance,Avg Score
+A - Similarity Only (Baseline),TF-IDF + Cosine Similarity,0.0,0.0133
+B - Trajectory Only,Growth Velocity Score,0.0,0.0021
+C - Fused (Your System),α=0.6 × Similarity + β=0.4 × Trajectory,0.0,0.0088

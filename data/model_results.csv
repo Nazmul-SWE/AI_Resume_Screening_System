@@ -1,0 +1,5 @@
+Model,Accuracy,F1,Precision,Recall
+SGD ElasticNet,0.8659,0.8652,0.8684,0.8659
+Random Forest,0.8598,0.8564,0.8758,0.8598
+Voting Ensemble,0.8598,0.8586,0.8697,0.8598
+Logistic Regression,0.8008,0.7951,0.8087,0.8008
